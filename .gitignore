@@ -1,0 +1,13 @@
+.env
+
+bin/
+*.exe
+*.out
+coverage.html
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+/docs
