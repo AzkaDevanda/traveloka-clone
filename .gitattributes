@@ -1,0 +1,10 @@
+# Simpan & checkout semua file teks dengan LF (format Linux),
+# karena code dan config ini dijalankan di container Linux.
+* text=auto eol=lf
+
+# Script PowerShell tetap CRLF agar nyaman di Windows.
+*.ps1 text eol=crlf
+
+# File biner jangan disentuh.
+*.png binary
+*.jpg binary
